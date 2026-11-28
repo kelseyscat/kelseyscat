@@ -2,11 +2,11 @@
 
 # Hi, I'm Chenlu 👋
 
-**胡晨璐 · @kelseyscat**
+**@kelseyscat**
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1800&color=2458B8&center=true&vCenter=true&width=650&lines=Building+reliable+systems+for+AI+agents.;Agent+Memory+%C2%B7+Context+Engineering+%C2%B7+KV+Cache)](https://github.com/kelseyscat)
 
-Software Engineer · M.Sc. in Artificial Intelligence @ Zhejiang University
+Software Engineer · Agent Memory & AI Systems
 
 </div>
 
@@ -21,11 +21,6 @@ Software Engineer · M.Sc. in Artificial Intelligence @ Zhejiang University
 - **代码记忆：** 参与 Coding Agent 记忆系统研发，负责代码索引与摘要的增量更新，并参与代码图可视化建设。
 - **缓存系统：** 从事内部 KVStore 模块开发与集成，涉及缓存读写接口、异步任务及 Python/C++ 接口衔接。
 - **工程实践：** 结合 AI 辅助开发，通过方案讨论、调试和测试验证推进功能实现。
-
-#### 🎓 Education
-
-**浙江大学** — `人工智能 · 硕士` — `2021.09 – 2024.09`  
-**浙江大学城市学院** — `计算机科学与技术 · 本科` — `2016.09 – 2020.06`
 
 #### 🔎 Project Focus
 
